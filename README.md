@@ -45,11 +45,11 @@
 
 * 预警引擎按 60 秒评估区域拥堵指数，写入预警事件表。
 
-演示环境中的大屏效果：
+Flink 迁移后的最终大屏效果：
 
-![实时交通大屏](docs/dashboard_after_flink_migration.png)
+![Flink 迁移后的实时交通大屏](docs/dashboard_after_flink_migration.png)
 
-![拥堵预警面板](docs/dashboard_alerts_live.png)
+以下数据流转示意图保留，用于说明一条数据如何经过 Flink 到达大屏。
 
 ### 2.1 大屏每个面板代表什么
 
