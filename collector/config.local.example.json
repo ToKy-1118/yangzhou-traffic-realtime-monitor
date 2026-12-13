@@ -1,0 +1,15 @@
+{
+  "lbs": {
+    "ak": "<YOUR_BAIDU_MAP_AK>",
+    "sk": "<YOUR_BAIDU_MAP_SK>"
+  },
+  "web": {
+    "cookie": ""
+  },
+  "kafka": {
+    "enabled": true,
+    "bootstrap_servers": "127.0.0.1:9092",
+    "topic": "traffic.raw",
+    "client_id": "traffic-collector-py"
+  }
+}

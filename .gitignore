@@ -1,0 +1,26 @@
+# 本地密钥与配置
+collector/config.local.json
+.env
+*.env
+
+# 采集数据与运行产物
+collector/data/
+collector.db
+*.json.gz
+*.log
+*.pyc
+*.pyo
+
+# Python 虚拟环境
+.venv/
+venv/
+__pycache__/
+
+# IDE
+.idea/
+.vscode/
+
+# 压缩包与系统文件
+collector_code.zip
+.DS_Store
+Thumbs.db
