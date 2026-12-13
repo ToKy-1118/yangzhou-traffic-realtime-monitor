@@ -47,6 +47,10 @@
 
 演示环境中的大屏效果：
 
+![实时交通大屏](docs/dashboard_after_flink_migration.png)
+
+![拥堵预警面板](docs/dashboard_alerts_live.png)
+
 ### 2.1 大屏每个面板代表什么
 
 大屏不直接读 SQL 文件，而是每 60 秒调用 FastAPI 接口，把 MySQL 查询结果转成 JSON，再由 ECharts 或 DOM 渲染：
